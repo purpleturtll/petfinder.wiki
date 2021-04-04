@@ -4,7 +4,7 @@
 2. **screens** - folder z poszczególnymi ekranami aplikacji:
    - home - ekran główny
    - pozostałe ekrany/stosy nawigacji, w zależności od konstrukcji nawigacji, na jaką się zdecydujemy
-3. **shared** - komponenty współdzielone dla różnych
+3. **shared** - komponenty współdzielone dla różnych ekranów aplikacji
 4. **shared_styles** - globalne style aplikacji
 
 # Organizacja plików
