@@ -1,14 +1,19 @@
 # Foldery
 
-1. **routes** - definicje ścieżek nawigacji projektu
-2. **screens** - folder z poszczególnymi ekranami aplikacji:
-   - home - ekran główny
-   - pozostałe ekrany/stosy nawigacji, w zależności od konstrukcji nawigacji, na jaką się zdecydujemy
-3. **components** - komponenty współdzielone dla różnych ekranów aplikacji
-4. **styles** - globalne style aplikacji
+1. **__mocks__** - dodatkowa konfiguracja JEST
+2. **__tests** - testy dla poszczególnych elementów aplikacji
+3. **.expo** - zależności Expo
+4. **assets** - statyczne dane aplikacji (np. obrazy)
+5. **components** - komponenty współdzielone dla różnych ekranów aplikacji
+6. **navigation** - definicje paska i stosów nawigacji
+7. **node_modules** - zależności Node.js
+8. **screens** - folder z poszczególnymi ekranami aplikacji
 
 # Organizacja plików
 
-* Komponenty wielokrotnego użytku umieszczamy w **_components_**
-* Style wielokrotnego użytku umieszczamy w **_styles_**
-* W przypadku gdy chcemy jednorazowo użyć **krótkiego** stylu/komponentu, definiujemy go w pliku komponentu, w którym chcemy go wykorzystać.
+* Komponenty wielokrotnego użytku umieszczamy w **components**
+* W przypadku gdy chcemy jednorazowo użyć **krótkiego** stylu/komponentu, definiujemy go w pliku komponentu, w którym chcemy go wykorzystać
+* Pasek i stosy nawigacji znajdują się w **navigation**
+* Pliki multimedialne i inną statyczną zawartość aplikacji umieszczamy w **assets**
+* Pliki z testami umieszczamy w **__tests__**
+* Pliki zawierające potrzebne mocki dla JEST umieszczamy w **__mocks__**
