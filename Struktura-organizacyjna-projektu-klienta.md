@@ -1,7 +1,7 @@
 # Foldery
 
 1. **__mocks__** - dodatkowa konfiguracja JEST
-2. **__tests** - testy dla poszczególnych elementów aplikacji
+2. **__tests__** - testy dla poszczególnych elementów aplikacji
 3. **.expo** - zależności Expo
 4. **assets** - statyczne dane aplikacji (np. obrazy)
 5. **components** - komponenty współdzielone dla różnych ekranów aplikacji
